@@ -173,8 +173,6 @@ doctype_js = {
 # ------------
 
 # before_install = "dinext_project_evaluation.install.before_install"
-after_install = "dinext_project_evaluation.install.after_install"
-after_migrate = "dinext_project_evaluation.install.after_migrate"
 
 # Uninstallation
 # ------------
@@ -356,3 +354,5 @@ doc_events = {
 workflow_approval_email_profile_providers = ["dinext_project_evaluation.workflow_settings.email_profiles"]
 
 workflow_approval_preserve_fixture_transition_ids = ['Dinext Project Scorecard Approval']
+
+dinext_dashboard_providers = ["dinext_project_evaluation.dashboard.provide"]
